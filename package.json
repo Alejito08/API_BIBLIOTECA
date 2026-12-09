@@ -1,0 +1,23 @@
+{
+  "name": "api_biblioteca",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/servidor.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node src/servidor.js",
+    "dev": "nodemon src/servidor.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
